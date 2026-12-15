@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#051a2c">
+<title>Traumwald · Eine Waldreise</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="wald/stil.css">
+<script type="importmap">{"imports":{"three":"./wald/vendor/three.module.min.js"}}</script>
+</head>
+<body>
+<svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="upload" viewBox="0 0 24 24"><path d="M12 15V3m-5 5 5-5 5 5M4 14v5q0 2 2 2h12q2 0 2-2v-5"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M11 4 5.5 9H2v6h3.5l5.5 5Z"/><path class="off" d="m16 10 5 5m0-5-5 5"/><path class="on" d="M15 8q4 4 0 8m3-11q7 7 0 14"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+<symbol id="leaf" viewBox="0 0 24 24"><path d="M4 20Q7 14 15 9M6 17C0 3 16 7 21 2c0 11-2 19-13 16"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="3"/></symbol>
+<symbol id="home-icon" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8M5 10v11h5v-6h4v6h5V10"/></symbol>
+<symbol id="move-icon" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M9 5l3-3 3 3M5 9l-3 3 3 3m14-6 3 3-3 3M9 19l3 3 3-3"/></symbol>
+<symbol id="eye-icon" viewBox="0 0 24 24"><path d="M2 12Q12-3 22 12 12 27 2 12Z"/><circle cx="12" cy="12" r="3.3"/></symbol>
+</defs></svg>
+<canvas id="world"></canvas>
+<section id="menu">
+<div id="sky"></div>
+<header>
+<div class="tools"><button id="load"><svg><use href="#upload"/></svg>CSV laden</button><span id="filename"></span>
+<input type="file" id="file" accept=".csv,text/csv" hidden></div>
+<div class="tools">
+<button id="audio" aria-label="Ton einschalten" title="Ton einschalten"><svg><use href="#sound"/></svg></button>
+<button id="full" aria-label="Vollbild umschalten" title="Vollbild"><svg><use href="#expand"/></svg></button>
+</div>
+</header>
+<main>
+<svg class="ornament" viewBox="0 0 250 56" aria-hidden="true">
+<defs><g id="vine"><path d="M1 34Q45 26 70 35T107 35"/><path fill="currentColor" stroke="none" d="M83 38Q68 39 61 48Q76 48 83 38M73 36Q64 23 48 22Q58 35 73 36M95 38Q86 26 77 25Q81 35 95 38M52 32Q44 32 37 39Q49 38 52 32M18 29l2-4 2 4-2 3Z"/></g></defs>
+<use href="#vine"/><use href="#vine" transform="translate(250 0) scale(-1 1)"/>
+<path fill="currentColor" stroke="none" d="M128 2a20 20 0 1 0 16 30A19 19 0 0 1 128 2M137 8q0 9 8 10-8 1-8 10-1-9-8-10 7-1 8-10M153 2l1.5 4 4 1.5-4 1.5-1.5 4-1.5-4-4-1.5 4-1.5ZM97 13l1.5 4 4 1.5-4 1.5-1.5 4-1.5-4-4-1.5 4-1.5Z"/>
+</svg>
+<h1>Traumwald</h1>
+<div id="stats"><svg><use href="#leaf"/></svg><span id="count">Der Wald erwacht …</span><i></i><span id="sessions"></span></div>
+<button id="enter" disabled><span>Wald betreten</span><svg><use href="#arrow"/></svg></button>
+<div id="message" role="status"></div>
+</main>
+<footer>
+<span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>Bewegen</span>
+<span><svg viewBox="0 0 20 26"><rect x="2" y="1" width="16" height="24" rx="8"/><path d="M10 6v5"/></svg>Umsehen</span>
+<span><kbd>Shift</kbd>Sprinten</span>
+<span><kbd>Esc</kbd>Menü</span>
+</footer>
+<footer class="touch-only" id="touch-hints">
+<span><svg><use href="#move-icon"/></svg>Links steuern</span>
+<span><svg><use href="#eye-icon"/></svg>Rechts umsehen</span>
+</footer>
+</section>
+<div id="hud" hidden>
+<header><button id="journal"><svg><use href="#book"/></svg><span id="progress"></span></button>
+<div class="tools">
+<button id="home" class="touch-only" aria-label="Zum Eingang"><svg><use href="#home-icon"/></svg></button>
+<button id="stop" aria-label="Menü öffnen"><svg><use href="#pause"/></svg></button></div></header>
+<div id="compass"><svg viewBox="0 0 24 24"><path d="m12 2 8 20-8-5-8 5Z" fill="currentColor"/></svg><span></span></div>
+<div class="touch-only" id="stick" aria-hidden="true">
+<svg viewBox="0 0 100 100"><path d="m45 13 5-5 5 5m32 32 5 5-5 5M45 87l5 5 5-5M13 45l-5 5 5 5"/></svg>
+<div id="knob"></div></div>
+<div id="dot"></div><div id="notice"></div>
+<footer><span><kbd>B</kbd>Waldbuch</span><span><kbd>H</kbd>Zum Eingang</span><span><kbd>Esc</kbd>Menü</span></footer>
+</div>
+<dialog id="atlas">
+<div class="book-head"><button id="close" aria-label="Schließen">×</button>
+<h2>Waldbuch</h2></div><p id="guide"></p><div id="entries"></div>
+</dialog>
+<script>if(location.protocol==='file:')document.querySelector('#message').textContent='Bitte im Projektordner mit python3 traumwald.py starten.'</script>
+<script type="module" src="wald/reise.js"></script>
+</body></html>

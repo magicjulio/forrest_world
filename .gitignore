@@ -1,0 +1,28 @@
+# Persönliche Exporte und lokale Kataloge
+*.csv
+!Wald.csv
+/pflanzen/
+/forest_pflanzen/*
+!/forest_pflanzen/pattern/
+/forest_pflanzen/pattern/*
+/AGENTS.md
+/Alle_Motive.html
+/Herbarium.html
+/Julius.html
+/Pflanzenuebersicht.jpg
+/forest_bilder_laden.py
+/pages.txt
+/pattern.html
+/pattern_import.py
+
+# Die Website braucht nur die exportierten GLBs.
+/Modelle/*
+!/Modelle/*.glb
+/.baumwerk/
+/baumwerk/entwurf/
+*.blend*
+__pycache__/
+*.pyc
+/_site/
+.env*
+.DS_Store

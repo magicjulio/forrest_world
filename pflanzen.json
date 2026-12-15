@@ -1,0 +1,611 @@
+{
+  "Maple": {
+    "id": 27,
+    "png": "pflanzen/Maple.png",
+    "webp": "forest_pflanzen/pattern/tree_type_27_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Wishing Tree": {
+    "id": 85,
+    "png": "pflanzen/Wishing Tree.png",
+    "webp": "forest_pflanzen/pattern/tree_type_85_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Nr. 85 zwischen Cosmos und Lantern Flower. Die eisblaue Krone passt zur Beschreibung."
+  },
+  "Wisteria": {
+    "id": 21,
+    "png": "pflanzen/Wisteria.png",
+    "webp": "forest_pflanzen/pattern/tree_type_21_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Celestial Tree": {
+    "id": 62,
+    "png": "pflanzen/Celestial Tree.png",
+    "webp": "forest_pflanzen/pattern/tree_type_62_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Nr. 62 vor Weeping Willow. Die Wolkenkrone passt zur Beschreibung. Das frühere Bild 140 gehört zu Snowflake Bush."
+  },
+  "Lotus": {
+    "id": 96,
+    "png": "pflanzen/Lotus.png",
+    "webp": "forest_pflanzen/pattern/tree_type_96_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Nr. 96 neben Water Spirit. Die Blüten stehen in einem Teich."
+  },
+  "Lavender": {
+    "id": 79,
+    "png": "pflanzen/Lavender.png",
+    "webp": "forest_pflanzen/pattern/tree_type_79_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Lover Tree": {
+    "id": 69,
+    "png": "pflanzen/Lover Tree.png",
+    "webp": "forest_pflanzen/pattern/tree_type_69_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Sundae Tree": {
+    "id": 68,
+    "png": "pflanzen/Sundae Tree.png",
+    "webp": "forest_pflanzen/pattern/tree_type_68_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Mushroom": {
+    "id": 18,
+    "png": "pflanzen/Mushroom.png",
+    "webp": "forest_pflanzen/pattern/tree_type_18_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Kitty": {
+    "id": 10,
+    "png": "pflanzen/Kitty.png",
+    "webp": "forest_pflanzen/pattern/tree_type_10_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Coconut Tree": {
+    "id": 9,
+    "png": "pflanzen/Coconut Tree.png",
+    "webp": "forest_pflanzen/pattern/tree_type_9_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Flaming Katy": {
+    "id": 139,
+    "png": "pflanzen/Flaming Katy.png",
+    "webp": "forest_pflanzen/pattern/tree_type_139_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Visuell anhand des Pattern-Maker-Motivs zugeordnet."
+  },
+  "Cedar": {
+    "id": 0,
+    "png": "pflanzen/Cedar.png",
+    "webp": "forest_pflanzen/pattern/tree_type_0_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Nr. 1 am Anfang der Liste."
+  },
+  "Carnation": {
+    "id": 33,
+    "png": "pflanzen/Carnation.png",
+    "webp": "forest_pflanzen/pattern/tree_type_33_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Cherry Blossom": {
+    "id": 8,
+    "png": "pflanzen/Cherry Blossom.png",
+    "webp": "forest_pflanzen/pattern/tree_type_8_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Visuell anhand des Pattern-Maker-Motivs zugeordnet."
+  },
+  "Flourishing Grass": {
+    "id": 11,
+    "png": "pflanzen/Flourishing Grass.png",
+    "webp": "forest_pflanzen/pattern/tree_type_11_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Moon Tree": {
+    "id": 37,
+    "png": "pflanzen/Moon Tree.png",
+    "webp": "forest_pflanzen/pattern/tree_type_37_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Forest Spirit": {
+    "id": 65,
+    "png": "pflanzen/Forest Spirit.png",
+    "webp": "forest_pflanzen/pattern/tree_type_65_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Cuckoo Clock": {
+    "id": 36,
+    "png": "pflanzen/Cuckoo Clock.png",
+    "webp": "forest_pflanzen/pattern/tree_type_36_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Star Coral": {
+    "id": 47,
+    "png": "pflanzen/Star Coral.png",
+    "webp": "forest_pflanzen/pattern/tree_type_47_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Rafflesia": {
+    "id": 29,
+    "png": "pflanzen/Rafflesia.png",
+    "webp": "forest_pflanzen/pattern/tree_type_29_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Four-Leaf Clover": {
+    "id": 64,
+    "png": "pflanzen/Four-Leaf Clover.png",
+    "webp": "forest_pflanzen/pattern/tree_type_64_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Balloon Flower": {
+    "id": 116,
+    "png": "pflanzen/Balloon Flower.png",
+    "webp": "forest_pflanzen/pattern/tree_type_116_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Am 15.12.2026 auf Nutzerwunsch übernommen, ohne zusätzlichen Bildnachweis. Ursprünglicher Hinweis: Die sternförmigen Blüten passen, die Abgrenzung zu Bellflower bleibt offen."
+  },
+  "Blue Flower": {
+    "id": 46,
+    "png": "pflanzen/Blue Flower.png",
+    "webp": "forest_pflanzen/pattern/tree_type_46_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Baobab": {
+    "id": 28,
+    "png": "pflanzen/Baobab.png",
+    "webp": "forest_pflanzen/pattern/tree_type_28_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Bear's Paw": {
+    "id": 58,
+    "png": "pflanzen/Bear's Paw.png",
+    "webp": "forest_pflanzen/pattern/tree_type_58_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Ginkgo": {
+    "id": 20,
+    "png": "pflanzen/Ginkgo.png",
+    "webp": "forest_pflanzen/pattern/tree_type_20_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Nr. 20 (Gingko) zwischen Cactus und Wisteria."
+  },
+  "Bush": {
+    "id": 6,
+    "png": "pflanzen/Bush.png",
+    "webp": "forest_pflanzen/pattern/tree_type_6_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Am 15.12.2026 auf Nutzerwunsch übernommen, ohne zusätzlichen Bildnachweis. Ursprünglicher Hinweis: Blühender Strauch als Kandidat. Der Screenshot zeigt Bush nicht. Die 13 Sitzungen belegen keine Freischaltung von Earth Day Tree."
+  },
+  "Octopus": {
+    "id": 7,
+    "png": "pflanzen/Octopus.png",
+    "webp": "forest_pflanzen/pattern/tree_type_7_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Lemon Tree": {
+    "id": 4,
+    "png": "pflanzen/Lemon Tree.png",
+    "webp": "forest_pflanzen/pattern/tree_type_4_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Nach Kronenform und Reihenfolge im App-Screenshot zugeordnet. Die lokale Variante zeigt weniger Details."
+  },
+  "Tangerine Tree": {
+    "id": 97,
+    "png": "pflanzen/Tangerine Tree.png",
+    "webp": "forest_pflanzen/pattern/tree_type_97_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Nr. 97 neben Sundae Tree. Nicht als Lemon Tree verwendet."
+  },
+  "Narcissus": {
+    "id": 87,
+    "png": "pflanzen/Narcissus.png",
+    "webp": "forest_pflanzen/pattern/tree_type_87_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Rainbow Eucalyptus": {
+    "id": 143,
+    "png": "pflanzen/Rainbow Eucalyptus.png",
+    "webp": "forest_pflanzen/pattern/tree_type_143_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Visuell anhand des Pattern-Maker-Motivs zugeordnet."
+  },
+  "Water Spirit": {
+    "id": 67,
+    "png": "pflanzen/Water Spirit.png",
+    "webp": "forest_pflanzen/pattern/tree_type_67_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Ball Cactus": {
+    "id": 13,
+    "png": "pflanzen/Ball Cactus.png",
+    "webp": "forest_pflanzen/pattern/tree_type_13_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Pumpkin": {
+    "id": 14,
+    "png": "pflanzen/Pumpkin.png",
+    "webp": "forest_pflanzen/pattern/tree_type_14_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Geraniums": {
+    "id": 101,
+    "png": "pflanzen/Geraniums.png",
+    "webp": "forest_pflanzen/pattern/tree_type_101_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Nr. 101 zwischen Jacaranda und dem Jubiläumskuchen."
+  },
+  "Bird of Paradise": {
+    "id": 135,
+    "png": "pflanzen/Bird of Paradise.png",
+    "webp": "forest_pflanzen/pattern/tree_type_135_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Visuell anhand des Pattern-Maker-Motivs zugeordnet."
+  },
+  "Nest": {
+    "id": 3,
+    "png": "pflanzen/Nest.png",
+    "webp": "forest_pflanzen/pattern/tree_type_3_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Nach Kronenform und Reihenfolge im App-Screenshot zugeordnet. Die lokale Variante zeigt weniger Details."
+  },
+  "Treehouse": {
+    "id": 2,
+    "png": "pflanzen/Treehouse.png",
+    "webp": "forest_pflanzen/pattern/tree_type_2_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Nach Kronenform und Reihenfolge im App-Screenshot zugeordnet. Die lokale Variante zeigt weniger Details."
+  },
+  "Dandelion": {
+    "id": 145,
+    "png": "pflanzen/Dandelion.png",
+    "webp": "forest_pflanzen/pattern/tree_type_145_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Visuell anhand des Pattern-Maker-Motivs zugeordnet."
+  },
+  "Christmas Tree": {
+    "id": 16,
+    "png": "pflanzen/Christmas Tree.png",
+    "webp": "forest_pflanzen/pattern/tree_type_16_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Incurved Chrysanthemum": {
+    "id": 140,
+    "png": "pflanzen/Incurved Chrysanthemum.png",
+    "webp": "forest_pflanzen/pattern/tree_type_140_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Am 15.12.2026 auf Nutzerwunsch übernommen, ohne zusätzlichen Bildnachweis. Ursprünglicher Hinweis: Gelbe, eingerollte Blüten. Vergleich mit ID 130 empfohlen."
+  },
+  "Monstera": {
+    "id": 106,
+    "png": "pflanzen/Monstera.png",
+    "webp": "forest_pflanzen/pattern/tree_type_106_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Planet Guardian": {
+    "id": 163,
+    "png": "pflanzen/Planet Guardian.png",
+    "webp": "forest_pflanzen/pattern/tree_type_163_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Am 15.12.2026 auf Nutzerwunsch übernommen, ohne zusätzlichen Bildnachweis. Ursprünglicher Hinweis: Baum mit Erdkugel als Krone. Auch ID 132 zeigt eine grüne Welt."
+  },
+  "Unicorn Tree": {
+    "id": 60,
+    "png": "pflanzen/Unicorn Tree.png",
+    "webp": "forest_pflanzen/pattern/tree_type_60_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Twilight Guardian": {
+    "id": 73,
+    "png": "pflanzen/Twilight Guardian.png",
+    "webp": "forest_pflanzen/pattern/tree_type_73_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Nr. 73 zwischen Lily Flower und Tulips."
+  },
+  "Venus Flytrap": {
+    "id": 144,
+    "png": "pflanzen/Venus Flytrap.png",
+    "webp": "forest_pflanzen/pattern/tree_type_144_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Visuell anhand des Pattern-Maker-Motivs zugeordnet."
+  },
+  "10th Anniversary Cake Tree": {
+    "id": 103,
+    "png": "pflanzen/10th Anniversary Cake Tree.png",
+    "webp": "forest_pflanzen/pattern/tree_type_103_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Banana": {
+    "id": 30,
+    "png": "pflanzen/Banana.png",
+    "webp": "forest_pflanzen/pattern/tree_type_30_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Cosmos": {
+    "id": 84,
+    "png": "pflanzen/Cosmos.png",
+    "webp": "forest_pflanzen/pattern/tree_type_84_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Statue of Tada": {
+    "id": 81,
+    "png": "pflanzen/Statue of Tada.png",
+    "webp": "forest_pflanzen/pattern/tree_type_81_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Flower Tree": {
+    "id": 1,
+    "png": "pflanzen/Flower Tree.png",
+    "webp": "forest_pflanzen/pattern/tree_type_1_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Nach Kronenform und Reihenfolge im App-Screenshot zugeordnet. Die lokale Variante zeigt weniger Details."
+  },
+  "Watermelon": {
+    "id": 22,
+    "png": "pflanzen/Watermelon.png",
+    "webp": "forest_pflanzen/pattern/tree_type_22_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Tulip": {
+    "id": 74,
+    "png": "pflanzen/Tulip.png",
+    "webp": "forest_pflanzen/pattern/tree_type_74_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Bamboo": {
+    "id": 23,
+    "png": "pflanzen/Bamboo.png",
+    "webp": "forest_pflanzen/pattern/tree_type_23_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Juniper": {
+    "id": 157,
+    "png": "pflanzen/Juniper.png",
+    "webp": "forest_pflanzen/pattern/tree_type_157_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Visuell anhand des Pattern-Maker-Motivs zugeordnet."
+  },
+  "Chinese Pine Tree": {
+    "id": 12,
+    "png": "pflanzen/Chinese Pine Tree.png",
+    "webp": "forest_pflanzen/pattern/tree_type_12_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Choco Chip Cupcake": {
+    "id": 171,
+    "png": "pflanzen/Choco Chip Cupcake.png",
+    "webp": "forest_pflanzen/pattern/tree_type_171_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Visuell anhand des Pattern-Maker-Motivs zugeordnet."
+  },
+  "Royal Poinciana": {
+    "id": 142,
+    "png": "pflanzen/Royal Poinciana.png",
+    "webp": "forest_pflanzen/pattern/tree_type_142_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Visuell anhand des Pattern-Maker-Motivs zugeordnet."
+  },
+  "Green Oak Tree": {
+    "id": 41,
+    "png": "pflanzen/Green Oak Tree.png",
+    "webp": "forest_pflanzen/pattern/tree_type_41_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Azalea": {
+    "id": 136,
+    "png": "pflanzen/Azalea.png",
+    "webp": "forest_pflanzen/pattern/tree_type_136_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Am 15.12.2026 auf Nutzerwunsch übernommen, ohne zusätzlichen Bildnachweis. Ursprünglicher Hinweis: Rosa Strauch mit langen Staubblättern. Ähnliches Motiv bei ID 141."
+  },
+  "Doggo Tree": {
+    "id": 57,
+    "png": "pflanzen/Doggo Tree.png",
+    "webp": "forest_pflanzen/pattern/tree_type_57_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Rose": {
+    "id": 26,
+    "png": "pflanzen/Rose.png",
+    "webp": "forest_pflanzen/pattern/tree_type_26_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Osmanthus": {
+    "id": 83,
+    "png": "pflanzen/Osmanthus.png",
+    "webp": "forest_pflanzen/pattern/tree_type_83_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Nr. 83 vor Cosmos."
+  },
+  "Apple Tree": {
+    "id": 34,
+    "png": "pflanzen/Apple Tree.png",
+    "webp": "forest_pflanzen/pattern/tree_type_34_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Lemon Cupcake": {
+    "id": 173,
+    "png": "pflanzen/Lemon Cupcake.png",
+    "webp": "forest_pflanzen/pattern/tree_type_173_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Visuell anhand des Pattern-Maker-Motivs zugeordnet."
+  },
+  "Rainbow Flower": {
+    "id": 38,
+    "png": "pflanzen/Rainbow Flower.png",
+    "webp": "forest_pflanzen/pattern/tree_type_38_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Camellia": {
+    "id": 76,
+    "png": "pflanzen/Camellia.png",
+    "webp": "forest_pflanzen/pattern/tree_type_76_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Lily Flower": {
+    "id": 72,
+    "png": "pflanzen/Lily Flower.png",
+    "webp": "forest_pflanzen/pattern/tree_type_72_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "9th Anniversary Cake Tree": {
+    "id": 99,
+    "png": "pflanzen/9th Anniversary Cake Tree.png",
+    "webp": "forest_pflanzen/pattern/tree_type_99_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Reed": {
+    "id": 154,
+    "png": "pflanzen/Reed.png",
+    "webp": "forest_pflanzen/pattern/tree_type_154_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Visuell anhand des Pattern-Maker-Motivs zugeordnet."
+  },
+  "Snowdrop": {
+    "id": 148,
+    "png": "pflanzen/Snowdrop.png",
+    "webp": "forest_pflanzen/pattern/tree_type_148_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Visuell anhand des Pattern-Maker-Motivs zugeordnet."
+  },
+  "Scarecrow": {
+    "id": 15,
+    "png": "pflanzen/Scarecrow.png",
+    "webp": "forest_pflanzen/pattern/tree_type_15_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Bald Cypress": {
+    "id": 159,
+    "png": "pflanzen/Bald Cypress.png",
+    "webp": "forest_pflanzen/pattern/tree_type_159_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Visuell anhand des Pattern-Maker-Motivs zugeordnet."
+  },
+  "Rice": {
+    "id": 80,
+    "png": "pflanzen/Rice.png",
+    "webp": "forest_pflanzen/pattern/tree_type_80_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Blueberry Macaron": {
+    "id": 167,
+    "png": "pflanzen/Blueberry Macaron.png",
+    "webp": "forest_pflanzen/pattern/tree_type_167_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Visuell anhand des Pattern-Maker-Motivs zugeordnet."
+  },
+  "Witch Mushroom": {
+    "id": 71,
+    "png": "pflanzen/Witch Mushroom.png",
+    "webp": "forest_pflanzen/pattern/tree_type_71_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Ghost Mushroom": {
+    "id": 39,
+    "png": "pflanzen/Ghost Mushroom.png",
+    "webp": "forest_pflanzen/pattern/tree_type_39_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Snowflake Bush": {
+    "id": 110,
+    "png": "pflanzen/Snowflake Bush.png",
+    "webp": "forest_pflanzen/pattern/tree_type_110_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Nr. 109 zwischen Spooky Tree und Mistletoe Wreath."
+  },
+  "Purple Oak Tree": {
+    "id": 44,
+    "png": "pflanzen/Purple Oak Tree.png",
+    "webp": "forest_pflanzen/pattern/tree_type_44_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Weeping Willow": {
+    "id": 63,
+    "png": "pflanzen/Weeping Willow.png",
+    "webp": "forest_pflanzen/pattern/tree_type_63_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Muscat Macaron": {
+    "id": 165,
+    "png": "pflanzen/Muscat Macaron.png",
+    "webp": "forest_pflanzen/pattern/tree_type_165_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Visuell anhand des Pattern-Maker-Motivs zugeordnet."
+  },
+  "Strawberry Cupcake": {
+    "id": 174,
+    "png": "pflanzen/Strawberry Cupcake.png",
+    "webp": "forest_pflanzen/pattern/tree_type_174_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Visuell anhand des Pattern-Maker-Motivs zugeordnet."
+  },
+  "Matcha Cupcake": {
+    "id": 170,
+    "png": "pflanzen/Matcha Cupcake.png",
+    "webp": "forest_pflanzen/pattern/tree_type_170_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Visuell anhand des Pattern-Maker-Motivs zugeordnet."
+  },
+  "Cat-tail Willow": {
+    "id": 45,
+    "png": "pflanzen/Cat-tail Willow.png",
+    "webp": "forest_pflanzen/pattern/tree_type_45_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  },
+  "Cactus": {
+    "id": 19,
+    "png": "pflanzen/Cactus.png",
+    "webp": "forest_pflanzen/pattern/tree_type_19_phase_4.webp",
+    "status": "Geprüft",
+    "hinweis": "Motiv und Name in der Vergleichsliste passen zusammen."
+  }
+}

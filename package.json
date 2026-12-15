@@ -1,0 +1,8 @@
+{
+  "name": "traumwald",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/wachstum.mjs"
+  }
+}
