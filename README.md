@@ -1,34 +1,24 @@
 # Traumwald
 
-[Den Wald im Browser erkunden](https://magicjulio.github.io/forrest_world/)
+Erkunde deinen Produktivitätswald aus [Forest](https://www.forestapp.cc/) in 3D.
 
-Aus einer Forest-CSV entsteht ein begehbarer 3D-Wald. Wie oft eine Pflanze wächst, hängt von der Anzahl ihrer Sitzungen und ihrer Höhe ab. Auch seltene Arten haben einen festen Fundort. Im Waldbuch kannst du ein Ziel für den Kompass auswählen.
+[![Zwei Forest-Wälder aus der Vogelperspektive links, rechts ein Spaziergang durch den Traumwald bei Mondlicht](docs/wald.svg)](https://magicjulio.github.io/forrest_world/)
 
-## Steuerung
+**[Traumwald im Browser öffnen](https://magicjulio.github.io/forrest_world/)**
 
-| Aktion | Computer | Smartphone und Tablet |
-| --- | --- | --- |
-| Gehen | WASD | Stick links ziehen |
-| Sprinten | Umschalt halten | Über den Rand des Sticks ziehen |
-| Umsehen | Maus | Rechts wischen |
-| Waldbuch | B | Buch oben links |
-| Zum Eingang | H | Haus oben rechts |
-| Pause | Esc | Pause oben rechts |
+## Deinen eigenen Wald laden
 
-## Eigene Sammlung
+1. Öffne in der Forest-App **Einstellungen → Profil → Exportieren deiner Daten**.
+2. Speichere die CSV-Datei auf deinem Gerät.
+3. Öffne [Traumwald](https://magicjulio.github.io/forrest_world/), wähle **CSV laden** und dann deine Datei.
+4. Klicke auf **Wald betreten**.
 
-Mit **CSV laden** kannst du einen Forest-Export mit der Spalte `Tree Type` auswählen. Die Datei wird nur im Browser gelesen. Die öffentliche Startsammlung `Wald.csv` enthält ausschließlich alphabetisch sortierte Pflanzennamen. Jede Zeile entspricht einer Sitzung.
+Deine CSV bleibt im Browser. Ohne eigene Datei startest du mit dem Beispielwald.
 
-## Lokal starten
+Am Computer gehst du mit **WASD** und schaust dich mit der **Maus** um. Auf dem Handy bewegst du dich mit dem linken Stick und wischst rechts zum Umsehen.
 
-Mit Python ab 3.9 im Projektordner ausführen.
+[Steuerung und lokaler Start](TRAUMWALD.md)
 
-```sh
-python3 traumwald.py
-```
+---
 
-Der Server öffnet den Wald im Browser. Falls du eine eigene `Plants_of_Julius.csv` im Projektordner ablegst, hat diese lokal Vorrang. Git ignoriert persönliche CSV-Dateien. Neue GLB-Dateien unter `Modelle/` erkennt der lokale Server automatisch. [Mehr zu Größen, Verteilung und Dateiformaten](TRAUMWALD.md)
-
-## GitHub Pages
-
-Bei jedem Push auf `main` prüft GitHub Actions die Verteilung und erstellt mit `python3 web_build.py` die statische Website in einem frischen Verzeichnis `_site/`. Das Modellverzeichnis wird dabei automatisch indexiert. Die Website benötigt WebGL 2. Three.js und die Schriften liegen mit ihren Lizenztexten in `wald/vendor/`.
+<a href="https://www.forestapp.cc/"><img src="docs/forest.png" width="28" alt="Forest"></a> Logo und Waldinseln stammen von [Forest](https://www.forestapp.cc/). Traumwald ist ein unabhängiges Projekt.

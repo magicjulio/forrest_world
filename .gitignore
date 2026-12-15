@@ -19,7 +19,8 @@
 /Modelle/*
 !/Modelle/*.glb
 /.baumwerk/
-/baumwerk/entwurf/
+/baumwerk/
+/BAEUME.md
 *.blend*
 __pycache__/
 *.pyc
